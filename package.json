@@ -1,0 +1,10 @@
+{
+  "name": "yijing-game-hall-static",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "弈境单机版：无需后端的静态棋牌游戏站",
+  "scripts": {
+    "start": "node serve.mjs"
+  }
+}
